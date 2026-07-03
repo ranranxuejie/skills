@@ -1,0 +1,39 @@
+{
+  "conference_id": "{{UUID}}",
+  "topic": "{{TOPIC}}",
+  "created_at": "{{TIMESTAMP}}",
+  "phase": "Phase_1_Init",
+  "current_round": 1,
+  "max_rounds": {{MAX_ROUNDS}},
+  "active_model": "{{FIRST_MODEL}}",
+  "lead_model": null,
+  "meeting_brief": {
+    "background": "{{BACKGROUND}}",
+    "scope": "{{SCOPE}}",
+    "deliverables": "{{DELIVERABLES}}",
+    "deliverable_format": "{{DELIVERABLE_FORMAT}}",
+    "evaluation_criteria": "{{EVALUATION_CRITERIA}}",
+    "constraints": "{{CONSTRAINTS}}",
+    "references": "{{REFERENCES}}",
+    "domain_knowledge": "{{DOMAIN_KNOWLEDGE}}",
+    "depth": "{{DEPTH}}"
+  },
+  "models": {
+    {{#MODELS}}
+    "{{MODEL_NAME}}": {
+      "status": "Pending",
+      "rounds_completed": 0,
+      "proposal_version": "0.0"
+    }{{#SEPARATOR}},{{/SEPARATOR}}
+    {{/MODELS}}
+  },
+  "arbitration": {
+    "active_issues": [],
+    "resolved_issues": []
+  },
+  "consensus": {
+    "approved_by": [],
+    "rejected_by": []
+  },
+  "history": []
+}
