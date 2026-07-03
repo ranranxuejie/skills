@@ -51,7 +51,7 @@ def parse_time(s):
 def get_free_slots(meetings, room_id, today, current_time):
     room_meetings = sorted([m for m in meetings if m['cid'] == room_id], key=lambda x: x['start'])
     ws = parse_time(f'{today} {current_time}:00')
-    we = parse_time(f'{today} 21:30:00')
+    we = parse_time(f'{today} 23:59:00')
     free_slots = []
     current = ws
     for m in room_meetings:
@@ -91,7 +91,7 @@ def query(date_str=None):
     lines.append(f'=== {date_str} 会议室空闲查询 (当前时间: {current_time}) ===')
 
     now = parse_time(f'{date_str} {current_time}:00')
-    end_of_day = parse_time(f'{date_str} 21:30:00')
+    end_of_day = parse_time(f'{date_str} 23:59:00')
 
     def format_room(slots):
         if len(slots) == 1 and slots[0][0] == now and slots[0][1] == end_of_day:

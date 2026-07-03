@@ -1,0 +1,1 @@
+git -C "C:\Users\Administrator\.skills" add . && git -C "C:\Users\Administrator\.skills" commit -m "update" && git -C "C:\Users\Administrator\.skills" push
