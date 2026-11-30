@@ -1,0 +1,4 @@
+interface:
+  display_name: "问题驱动的研究现状写作"
+  short_description: "围绕具体研究问题解释方法动机、操作与目的，按递进或并列关系整合文献"
+  default_prompt: "请使用 $problem-driven-literature-review，按研究问题、方法逻辑和已有结果重写这段国内外研究现状。"
